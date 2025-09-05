@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Mochila Fjallraven - Foldsack No. 1 para laptop de 15”",
+    "price": 109.95,
+    "description": "Mochila para uso diario, ideal para trabajo, con compartimento acolchado para portátil.",
+    "category": "Ropa de hombre",
+    "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+    "rating": { "rate": 3.9, "count": 120 }
+  },
+  {
+    "id": 2,
+    "title": "Camiseta premium ajustada de manga larga",
+    "price": 22.3,
+    "description": "Camiseta ligera y transpirable con cuello redondo y diseño moderno, perfecta para uso casual.",
+    "category": "Ropa de hombre",
+    "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+    "rating": { "rate": 4.1, "count": 259 }
+  },
+  {
+    "id": 3,
+    "title": "Chaqueta de algodón para hombre",
+    "price": 55.99,
+    "description": "Chaqueta resistente y abrigada, ideal para primavera, otoño e invierno, apta para actividades al aire libre.",
+    "category": "Ropa de hombre",
+    "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+    "rating": { "rate": 4.7, "count": 500 }
+  },
+  {
+    "id": 4,
+    "title": "Camisa azul cielo casual slim fit",
+    "price": 15.99,
+    "description": "Camisa ajustada con diseño moderno, cómoda y versátil para ocasiones casuales.",
+    "category": "Ropa de hombre",
+    "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
+    "rating": { "rate": 2.1, "count": 430 }
+  },
+  {
+    "id": 5,
+    "title": "Pulsera Dragón Naga de oro y plata",
+    "price": 695,
+    "description": "Pulsera inspirada en el dragón de agua, símbolo de amor, abundancia y protección.",
+    "category": "Joyería",
+    "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+    "rating": { "rate": 4.6, "count": 400 }
+  },
+  {
+    "id": 6,
+    "title": "Collar micropavé de oro macizo",
+    "price": 168,
+    "description": "Collar elegante con garantía de satisfacción, ideal como regalo o accesorio diario.",
+    "category": "Joyería",
+    "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+    "rating": { "rate": 3.9, "count": 70 }
+  },
+  {
+    "id": 7,
+    "title": "Anillo de compromiso princesa en oro blanco",
+    "price": 9.99,
+    "description": "Anillo clásico de compromiso o promesa, ideal para ocasiones especiales.",
+    "category": "Joyería",
+    "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+    "rating": { "rate": 3, "count": 400 }
+  },
+  {
+    "id": 8,
+    "title": "Aretes túnel chapados en oro rosa",
+    "price": 10.99,
+    "description": "Aretes de acero inoxidable con diseño elegante, fino, redondos y acabado en oro rosa.",
+    "category": "Joyería",
+    "image": "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png",
+    "rating": { "rate": 1.9, "count": 100 }
+  },
+  {
+    "id": 9,
+    "title": "Disco duro portátil WD 2TB USB 3.0",
+    "price": 64,
+    "description": "Disco duro externo rápido y compatible con USB 3.0 y 2.0, ideal para almacenamiento portátil.",
+    "category": "Electrónica",
+    "image": "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
+    "rating": { "rate": 3.3, "count": 203 }
+  },
+  {
+    "id": 10,
+    "title": "SSD interno SanDisk PLUS 1TB SATA III",
+    "price": 109,
+    "description": "Unidad SSD interna que mejora el rendimiento y velocidad de inicio de tu PC.",
+    "category": "Electrónica",
+    "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png",
+    "rating": { "rate": 2.9, "count": 470 }
+  },
+  {
+    "id": 11,
+    "title": "SSD Silicon negro Power 256GB A55",
+    "price": 109,
+    "description": "SSD de alto rendimiento con tecnología SLC Cache para mayor velocidad y durabilidad.",
+    "category": "Electrónica",
+    "image": "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png",
+    "rating": { "rate": 4.8, "count": 319 }
+  },
+  {
+    "id": 12,
+    "title": "Disco duro plano WD 4TB para PS4",
+    "price": 114,
+    "description": "Almacena más juegos y expande tu experiencia en PlayStation 4 con diseño portátil.",
+    "category": "Electrónica",
+    "image": "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png",
+    "rating": { "rate": 4.8, "count": 400 }
+  },
+  {
+    "id": 13,
+    "title": "Monitor Acer SB220Q 21.5” Full HD",
+    "price": 599,
+    "description": "Monitor ultra delgado con tecnología IPS y diseño sin marco para mayor inmersión.",
+    "category": "Electrónica",
+    "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
+    "rating": { "rate": 2.9, "count": 250 }
+  },
+  {
+    "id": 14,
+    "title": "Monitor curvo Samsung 49” 144Hz QLED",
+    "price": 999.99,
+    "description": "Pantalla ultra ancha para juegos con tecnología QLED, HDR y alta tasa de refresco.",
+    "category": "Electrónica",
+    "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png",
+    "rating": { "rate": 2.2, "count": 140 }
+  },
+  {
+    "id": 15,
+    "title": "Chaqueta de snowboard 3 en 1 para mujer",
+    "price": 56.99,
+    "description": "Chaqueta impermeable con forro desmontable y múltiples bolsillos, ideal para invierno.",
+    "category": "Ropa de mujer",
+    "image": "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
+    "rating": { "rate": 2.6, "count": 235 }
+  },
+  {
+    "id": 16,
+    "title": "Chaqueta biker de cuero sintético con capucha",
+    "price": 29.95,
+    "description": "Chaqueta negra resistente de cuero sintético con estilo moderno y capucha desmontable.",
+    "category": "Ropa de mujer",
+    "image": "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png",
+    "rating": { "rate": 2.9, "count": 340 }
+  },
+  {
+    "id": 17,
+    "title": "Impermeable a rayas para mujer",
+    "price": 39.99,
+    "description": "Chaqueta ligera impermeable con capucha ajustable, ideal para clima lluvioso.",
+    "category": "Ropa de mujer",
+    "image": "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png",
+    "rating": { "rate": 3.8, "count": 679 }
+  },
+  {
+    "id": 18,
+    "title": "Blusa cuello barco de manga corta",
+    "price": 9.85,
+    "description": "Blusa ligera y elástica con diseño femenino, ideal para uso diario o casual.",
+    "category": "Ropa de mujer",
+    "image": "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png",
+    "rating": { "rate": 4.7, "count": 130 }
+  },
+  {
+    "id": 19,
+    "title": "Camiseta deportiva de manga corta",
+    "price": 7.95,
+    "description": "Camiseta ligera y transpirable que absorbe humedad, perfecta para entrenamiento.",
+    "category": "Ropa de mujer",
+    "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+    "rating": { "rate": 4.5, "count": 146 }
+  },
+  {
+    "id": 20,
+    "title": "Camiseta casual con estampado",
+    "price": 12.99,
+    "description": "Camiseta de algodón con diseño moderno, ideal para cualquier temporada.",
+    "category": "Ropa de mujer",
+    "image": "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
+    "rating": { "rate": 3.6, "count": 145 }
+  }
+]

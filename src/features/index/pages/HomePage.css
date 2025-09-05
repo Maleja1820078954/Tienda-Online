@@ -1,0 +1,35 @@
+.section {
+  background-image: url("img/mesita.jpg"); /* ruta de tu imagen */
+  background-size: cover; /* Hace que la imagen cubra toda la sección sin deformarse */
+  background-position: center; /* Centra la imagen de fondo horizontal y verticalmente */
+  height: 70vh; /* Altura de la sección: 70% de la ventana */
+  display: flex; /* Activa Flexbox para alinear contenido */
+  width: 1308px;
+  align-items: center; /* Centra verticalmente el contenido */
+  justify-content: flex-start; /* Alinea el contenido a la izquierda */
+  padding-left: 50px; /* Espacio interno a la izquierda del contenido */
+  color: white; /* Color del texto */
+  font-family: 'Poppins', sans-serif; /* Fuente del texto */
+  border-radius: 1px; /* Bordes redondeados de la sección */
+  margin-top: 100px; /* Separación del nav*/
+}
+
+
+.section-content {
+  max-width: 700px;
+  text-align: left; /* Alinea el texto dentro del bloque */
+}
+
+.section h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: black;
+}
+
+.section p {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  line-height: 1.5;
+  color: black;
+}
+

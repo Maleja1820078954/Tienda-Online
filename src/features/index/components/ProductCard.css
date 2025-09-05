@@ -1,0 +1,48 @@
+.producto-card {
+  background: white; /* Fondo blanco */
+  border: 1px solid #f8d7e9; /* Borde gris claro */
+  border-radius: 8px; /* Bordes redondeados */
+  padding: 15px; /* Espaciado interno */
+  text-align: left; /* Centra el contenido */
+  transition: transform 0.3s ease; /* Efecto suave */
+  font-family: 'Poppins', sans-serif;
+}
+
+.producto-card img {
+  width: 100%; /* Imagen ocupa todo el ancho */
+  height: 200px; /* Altura fija */
+  object-fit: contain; /* Mantiene proporción */
+  margin-bottom: 10px;
+}
+
+.producto-card h3 {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.producto-card .categoria {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.producto-card .descripcion {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 10px 0;
+  text-align: left;
+}
+
+.producto-card .precio {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ff6f00;
+}
+
+.producto-card .valoracion {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.producto-card:hover {
+  transform: scale(1.05); /* Pequeño zoom al pasar el mouse */
+}
